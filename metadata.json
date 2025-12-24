@@ -1,0 +1,5 @@
+{
+  "name": "AI Appointment Setter",
+  "description": "An AI-powered phone outreach application to automate appointment setting. Customize AI models, voices, scripts, and track campaign performance. Features include Text-to-Speech voice testing and AI-powered image editing.",
+  "requestFramePermissions": []
+}
